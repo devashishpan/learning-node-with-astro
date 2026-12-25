@@ -1,5 +1,7 @@
-// @ts-check
 import { defineConfig } from 'astro/config';
 
-// https://astro.build/config
-export default defineConfig({});
+export default defineConfig({
+  site: 'https://`base`.github.io',
+  // Only add `base` if your repo is NOT named `<your-username>.github.io`
+  base: '/learning-node-with-astro',
+});
