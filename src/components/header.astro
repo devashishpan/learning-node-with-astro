@@ -1,0 +1,12 @@
+---
+import Nav from "../components/nav.astro";
+interface Props {
+	title?: string;
+	body?: string;
+}
+
+const { title, body = "Default description" } = Astro.props;
+---
+
+<div>this is header!!</div>
+<Nav />

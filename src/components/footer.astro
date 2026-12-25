@@ -1,0 +1,10 @@
+---
+interface Props {
+	title?: string;
+	body?: string;
+}
+
+const { title, body = "Default description" } = Astro.props;
+---
+
+<div>this is footer!!</div>
